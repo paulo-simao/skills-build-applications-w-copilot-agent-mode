@@ -27,7 +27,7 @@ export default function Workouts() {
       active = false;
     };
   }, []);
-
+ 
   return (
     <section className="card h-100">
       <div className="card-body">
